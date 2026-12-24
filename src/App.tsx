@@ -12,11 +12,11 @@ import {
   Database,
   ArrowRight,
   Cpu,
-  Github,
   Zap,
   Copy,
   Check
 } from 'lucide-react';
+import { Github } from './BrandIcons';
 
 const navItems = [
   { label: 'Rules Registry', url: 'https://github.com/voku/slop-scan/blob/main/docs/rules.md' },
